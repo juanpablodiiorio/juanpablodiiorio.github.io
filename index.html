@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Juan Pablo Di Iorio | Economics</title>
+<meta name="description" content="Juan Pablo Di Iorio, economist. Research, teaching and CV.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#fbfaf7; --panel:#f3f1ec; --text:#1d1d1b; --muted:#66645f;
+  --line:#dedbd3; --accent:#1f4e79; --accent-soft:#e6eef6;
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#151617; --panel:#1c1e20; --text:#ecebe7; --muted:#a3a19b;
+    --line:#2f3235; --accent:#8fbbe6; --accent-soft:#1f2c3a;
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0; background:var(--bg); color:var(--text);
+  font-family:"Inter",system-ui,sans-serif; font-size:16px; line-height:1.65;
+}
+a{color:var(--accent); text-decoration:none}
+a:hover{text-decoration:underline}
+
+.layout{display:grid; grid-template-columns:300px minmax(0,1fr); max-width:1120px; margin:0 auto}
+
+/* Sidebar */
+.sidebar{
+  position:sticky; top:0; align-self:start; height:100vh; overflow-y:auto;
+  padding:56px 32px 32px; border-right:1px solid var(--line);
+}
+.photo{
+  width:168px; height:168px; border-radius:50%; object-fit:cover;
+  background:var(--panel); border:1px solid var(--line); display:block;
+}
+.photo-ph{display:flex; align-items:center; justify-content:center; color:var(--muted); font-family:"Source Serif 4",Georgia,serif; font-size:52px}
+.empty{color:var(--muted); font-style:italic}
+.sidebar h1{font-family:"Source Serif 4",Georgia,serif; font-weight:600; font-size:28px; line-height:1.2; margin:24px 0 6px}
+.role{color:var(--muted); margin:0 0 20px; font-size:15px}
+.contact{list-style:none; padding:0; margin:0 0 24px; font-size:14.5px}
+.contact li{margin:6px 0}
+.btn{
+  display:inline-block; padding:9px 18px; border-radius:6px; font-weight:500; font-size:14.5px;
+  background:var(--accent); color:var(--bg);
+}
+.btn:hover{text-decoration:none; opacity:.9}
+.nav{margin-top:32px; padding-top:20px; border-top:1px solid var(--line); display:flex; flex-direction:column; gap:8px; font-size:14.5px}
+.nav a{color:var(--muted)}
+.nav a:hover{color:var(--accent)}
+
+/* Main */
+main{padding:56px 48px 80px; max-width:760px}
+section{margin-bottom:56px; scroll-margin-top:24px}
+h2{
+  font-family:"Source Serif 4",Georgia,serif; font-weight:600; font-size:24px;
+  margin:0 0 18px; padding-bottom:8px; border-bottom:1px solid var(--line);
+}
+h3{font-size:13px; font-weight:600; letter-spacing:.08em; text-transform:uppercase; color:var(--muted); margin:32px 0 12px}
+p{margin:0 0 14px}
+.fields{color:var(--muted); font-size:15px}
+
+.paper{margin:0 0 22px}
+.paper-title{font-family:"Source Serif 4",Georgia,serif; font-size:19px; font-weight:600; line-height:1.35; margin:0}
+.paper-meta{color:var(--muted); font-size:14.5px; margin:3px 0 6px}
+.links{font-size:14px; display:flex; flex-wrap:wrap; gap:6px 14px; align-items:center}
+details{font-size:14.5px}
+summary{cursor:pointer; color:var(--accent); list-style:none; display:inline}
+summary::-webkit-details-marker{display:none}
+summary::after{content:" +"}
+details[open] summary::after{content:" −"}
+.abstract{margin:10px 0 0; padding:12px 16px; background:var(--panel); border-left:3px solid var(--accent); color:var(--text); line-height:1.6}
+
+.jmp{background:var(--accent-soft); border-radius:8px; padding:20px 22px; margin-bottom:28px}
+.tag{display:inline-block; font-size:12px; font-weight:600; letter-spacing:.06em; text-transform:uppercase; color:var(--accent); margin-bottom:6px}
+.jmp .abstract{background:var(--bg)}
+
+.teach{list-style:none; padding:0; margin:0}
+.teach li{padding:10px 0; border-bottom:1px solid var(--line)}
+.teach li:last-child{border-bottom:0}
+.teach span{color:var(--muted); font-size:14.5px; display:block}
+
+footer{color:var(--muted); font-size:13px; padding-top:20px; border-top:1px solid var(--line)}
+
+@media (max-width: 820px){
+  .layout{grid-template-columns:1fr}
+  .sidebar{position:static; height:auto; border-right:0; border-bottom:1px solid var(--line); padding:32px 20px 24px}
+  .photo{width:120px; height:120px}
+  .nav{flex-direction:row; flex-wrap:wrap; gap:6px 18px}
+  main{padding:32px 20px 56px}
+}
+</style>
+</head>
+<body>
+<div class="layout">
+
+  <aside class="sidebar">
+    <!-- FOTO: subir photo.jpg y reemplazar el div por:
+         <img class="photo" src="photo.jpg" alt="Juan Pablo Di Iorio"> -->
+    <div class="photo photo-ph" aria-hidden="true">JD</div>
+
+    <h1>Juan Pablo Di Iorio</h1>
+    <p class="role">Economist</p>
+
+    <!-- CONTACTO: descomentar y completar
+    <ul class="contact">
+      <li><a href="mailto:EMAIL">EMAIL</a></li>
+      <li><a href="URL">Google Scholar</a></li>
+      <li><a href="URL">GitHub</a></li>
+    </ul>
+    <a class="btn" href="cv.pdf">Download CV</a>
+    -->
+
+    <nav class="nav">
+      <a href="#about">About</a>
+      <a href="#research">Research</a>
+      <a href="#teaching">Teaching</a>
+    </nav>
+  </aside>
+
+  <main>
+    <section id="about">
+      <h2>About</h2>
+      <p>Welcome to my website. I am an economist. This page gathers my research, teaching and CV.</p>
+      <p class="empty">The site is currently being updated.</p>
+    </section>
+
+    <section id="research">
+      <h2>Research</h2>
+
+      <h3>Working papers</h3>
+      <p class="empty">Papers will be posted here soon.</p>
+
+      <!-- PLANTILLA DE PAPER: copiar, descomentar y completar
+      <article class="paper">
+        <p class="paper-title">TITLE</p>
+        <p class="paper-meta">with COAUTHOR · YEAR</p>
+        <div class="links">
+          <a href="papers/FILE.pdf">PDF</a>
+          <details>
+            <summary>Abstract</summary>
+            <p class="abstract">ABSTRACT</p>
+          </details>
+        </div>
+      </article>
+      -->
+
+      <!-- PLANTILLA DE JOB MARKET PAPER (va arriba de Working papers)
+      <div class="jmp paper">
+        <span class="tag">Job Market Paper</span>
+        <p class="paper-title">TITLE</p>
+        <p class="paper-meta">COAUTHORS · MONTH YEAR</p>
+        <div class="links">
+          <a href="papers/jmp.pdf">PDF</a>
+          <details>
+            <summary>Abstract</summary>
+            <p class="abstract">ABSTRACT</p>
+          </details>
+        </div>
+      </div>
+      -->
+
+      <h3>Work in progress</h3>
+      <p class="empty">Coming soon.</p>
+    </section>
+
+    <section id="teaching">
+      <h2>Teaching</h2>
+      <p class="empty">Coming soon.</p>
+      <!-- PLANTILLA
+      <ul class="teach">
+        <li>COURSE <span>ROLE · INSTITUTION · YEARS</span></li>
+      </ul>
+      -->
+    </section>
+
+    <footer>© <span id="y"></span> Juan Pablo Di Iorio</footer>
+  </main>
+</div>
+<script>document.getElementById('y').textContent = new Date().getFullYear();</script>
+</body>
+</html>
